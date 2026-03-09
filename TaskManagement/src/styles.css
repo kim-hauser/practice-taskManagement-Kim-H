@@ -1,0 +1,95 @@
+/* Global page styling */
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, #0f1f2e, #07131c);
+  color: #e6f2f1;
+}
+
+/* Page container */
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+/* Header */
+
+h1 {
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin-bottom: 30px;
+  color: #9be3c3;
+}
+
+h2 {
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* Task cards */
+
+.task-card {
+  background: #102a3a;
+  border: 1px solid rgba(100, 200, 170, 0.15);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+
+  box-shadow: 
+    0 2px 6px rgba(0,0,0,0.35),
+    inset 0 1px 0 rgba(255,255,255,0.03);
+
+  transition: all 0.18s ease;
+}
+
+.task-card:hover {
+  background: #143447;
+  border-color: rgba(100, 200, 170, 0.4);
+
+  box-shadow:
+    0 6px 18px rgba(0,0,0,0.45),
+    0 0 8px rgba(100, 200, 170, 0.25);
+
+  transform: translateY(-2px);
+}
+
+/* Links */
+
+.task-link {
+  text-decoration: none;
+  color: #9be3c3;
+  font-weight: 500;
+  font-size: 1.05rem;
+  display: inline-block;
+}
+
+.task-link:hover {
+  color: #bff3db;
+}
+
+.task-link:focus-visible {
+  outline: 2px solid #5fd6a7;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Description text */
+
+.task-desc {
+  margin-top: 6px;
+  font-size: 0.95rem;
+  color: #b8d5d2;
+}
+
+/* Box sizing/selection */
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(100, 200, 170, 0.35);
+}
